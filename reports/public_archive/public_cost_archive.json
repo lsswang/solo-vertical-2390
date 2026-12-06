@@ -1,0 +1,752 @@
+{
+  "archive_id": "ARCH-PUBLIC-COST-20261206",
+  "delivery_route": "PER_ITEM_INVALIDATION_WITH_ARRIVAL_REVALIDATION",
+  "specimens": {
+    "SPEC-ALPHA-001": {
+      "specimen_id": "SPEC-ALPHA-001",
+      "portfolio_id": "P-TEACH-ALPHA",
+      "revision_of": null,
+      "consent": "CONTRIBUTED",
+      "line_public": true,
+      "synthetic_allowed": true,
+      "state": "ELIGIBLE",
+      "pending_reason": "",
+      "content_sha256": "6b4507523b970cf2573494c94d0b58b94d75a53a8ac2b569d6fa93d89212972b",
+      "registered_at": "2026-12-06T09:00:00+08:00",
+      "revalidated_at": null,
+      "batch": {
+        "portfolio_id": "P-TEACH-ALPHA",
+        "session_id": "SESS-ALPHA-20261204",
+        "leg_count": 2,
+        "gross_notional": "20000.00",
+        "fees_total": "4.00",
+        "shortfall_total": "6.00",
+        "total_execution_cost": "10.00",
+        "external_cash_excluded": "0",
+        "external_position_value_excluded": "0",
+        "exclusion_note": "EXTERNAL_CASH and EXTERNAL_POSITION ledger events are capital inflows, never fees; they are excluded from execution cost.",
+        "legs": [
+          {
+            "fill_id": "FILL-0001",
+            "portfolio_id": "P-TEACH-ALPHA",
+            "snapshot_id": "S-ALPHA-T2",
+            "leg_id": "PLAN-0003-LEG-01",
+            "timestamp": "2026-12-04T09:40:00+08:00",
+            "data_as_of": "2026-12-04T09:40:00+08:00",
+            "visible_through": "2026-12-04T09:40:00+08:00",
+            "instrument_id": "NT_LONG",
+            "side": "SELL",
+            "lots": 1,
+            "lot_size": 100,
+            "units": 100,
+            "quote_bid": "103.97",
+            "quote_ask": "104.03",
+            "ref_price": "104.00",
+            "execution_price": "103.97",
+            "gross": "10397.00",
+            "fee_rate": "0.0002",
+            "fee": "2.08",
+            "shortfall_per_unit": "0.03",
+            "shortfall_total": "3.00",
+            "total_cost": "5.08"
+          },
+          {
+            "fill_id": "FILL-0002",
+            "portfolio_id": "P-TEACH-ALPHA",
+            "snapshot_id": "S-ALPHA-T2",
+            "leg_id": "PLAN-0003-LEG-02",
+            "timestamp": "2026-12-04T09:40:00+08:00",
+            "data_as_of": "2026-12-04T09:40:00+08:00",
+            "visible_through": "2026-12-04T09:40:00+08:00",
+            "instrument_id": "NT_SHORT",
+            "side": "BUY",
+            "lots": 1,
+            "lot_size": 100,
+            "units": 100,
+            "quote_bid": "95.97",
+            "quote_ask": "96.03",
+            "ref_price": "96.00",
+            "execution_price": "96.03",
+            "gross": "9603.00",
+            "fee_rate": "0.0002",
+            "fee": "1.92",
+            "shortfall_per_unit": "0.03",
+            "shortfall_total": "3.00",
+            "total_cost": "4.92"
+          }
+        ]
+      }
+    },
+    "SPEC-BOUND-001": {
+      "specimen_id": "SPEC-BOUND-001",
+      "portfolio_id": "P-BOUNDARY-JITTER",
+      "revision_of": null,
+      "consent": "WITHDRAWN",
+      "line_public": false,
+      "synthetic_allowed": true,
+      "state": "INVALIDATED",
+      "pending_reason": "contribution withdrawn: 隔壁教研台撤出有条件贡献；未满足条件即失效，逐个失效，不影响 Alpha 标本。",
+      "content_sha256": "ed69613859e32a90f055295d6e9fbf35170118badd1eefab4170110c83a1fc99",
+      "registered_at": "2026-12-06T09:00:00+08:00",
+      "revalidated_at": "2026-12-06T10:00:00+08:00",
+      "batch": {
+        "portfolio_id": "P-BOUNDARY-JITTER",
+        "session_id": "SESS-BOUND-20261204",
+        "leg_count": 1,
+        "gross_notional": "9704.00",
+        "fees_total": "1.94",
+        "shortfall_total": "4.00",
+        "total_execution_cost": "5.94",
+        "external_cash_excluded": "0",
+        "external_position_value_excluded": "0",
+        "exclusion_note": "EXTERNAL_CASH and EXTERNAL_POSITION ledger events are capital inflows, never fees; they are excluded from execution cost.",
+        "legs": [
+          {
+            "fill_id": "FILL-0001",
+            "portfolio_id": "P-BOUNDARY-JITTER",
+            "snapshot_id": "S-BOUND-T2",
+            "leg_id": "PLAN-0003-LEG-01",
+            "timestamp": "2026-12-04T10:10:00+08:00",
+            "data_as_of": "2026-12-04T10:10:00+08:00",
+            "visible_through": "2026-12-04T10:10:00+08:00",
+            "instrument_id": "CI_BOUND",
+            "side": "BUY",
+            "lots": 1,
+            "lot_size": 100,
+            "units": 100,
+            "quote_bid": "96.96",
+            "quote_ask": "97.04",
+            "ref_price": "97.00",
+            "execution_price": "97.04",
+            "gross": "9704.00",
+            "fee_rate": "0.0002",
+            "fee": "1.94",
+            "shortfall_per_unit": "0.04",
+            "shortfall_total": "4.00",
+            "total_cost": "5.94"
+          }
+        ]
+      }
+    },
+    "SPEC-BOUND-002": {
+      "specimen_id": "SPEC-BOUND-002",
+      "portfolio_id": "P-BOUNDARY-JITTER",
+      "revision_of": "SPEC-BOUND-001",
+      "consent": "CONTRIBUTED",
+      "line_public": true,
+      "synthetic_allowed": true,
+      "state": "ELIGIBLE",
+      "pending_reason": "",
+      "content_sha256": "4402655b0062daa609f5872a0bb90c05b913479294e914ad44fa8b89b0141703",
+      "registered_at": "2026-12-06T10:30:00+08:00",
+      "revalidated_at": "2026-12-06T10:30:00+08:00",
+      "batch": {
+        "portfolio_id": "P-BOUNDARY-JITTER",
+        "session_id": "SESS-BOUND-20261204",
+        "leg_count": 1,
+        "gross_notional": "9704.00",
+        "fees_total": "2.91",
+        "shortfall_total": "4.00",
+        "total_execution_cost": "6.91",
+        "external_cash_excluded": "0",
+        "external_position_value_excluded": "0",
+        "exclusion_note": "EXTERNAL_CASH and EXTERNAL_POSITION ledger events are capital inflows, never fees; they are excluded from execution cost.",
+        "legs": [
+          {
+            "fill_id": "FILL-0001",
+            "portfolio_id": "P-BOUNDARY-JITTER",
+            "snapshot_id": "S-BOUND-T2",
+            "leg_id": "PLAN-0003-LEG-01",
+            "timestamp": "2026-12-04T10:10:00+08:00",
+            "data_as_of": "2026-12-04T10:10:00+08:00",
+            "visible_through": "2026-12-04T10:10:00+08:00",
+            "instrument_id": "CI_BOUND",
+            "side": "BUY",
+            "lots": 1,
+            "lot_size": 100,
+            "units": 100,
+            "quote_bid": "96.96",
+            "quote_ask": "97.04",
+            "ref_price": "97.00",
+            "execution_price": "97.04",
+            "gross": "9704.00",
+            "fee_rate": "0.0003",
+            "fee": "2.91",
+            "shortfall_per_unit": "0.04",
+            "shortfall_total": "4.00",
+            "total_cost": "6.91"
+          }
+        ]
+      }
+    }
+  },
+  "grants": {
+    "GRANT-TRUSTEE-A": {
+      "grant_id": "GRANT-TRUSTEE-A",
+      "trustee_id": "TRUSTEE-REVIEWER-A",
+      "resource_window_id": "WIN-REVIEW-A",
+      "scopes": [
+        "SPEC-ALPHA-001"
+      ],
+      "state": "SCOPE_REVOKED",
+      "history": [
+        {
+          "at": "2026-12-06T09:15:00+08:00",
+          "event": "GRANT_ISSUED",
+          "scopes": [
+            "SPEC-ALPHA-001",
+            "SPEC-BOUND-001"
+          ]
+        },
+        {
+          "at": "2026-12-06T10:45:00+08:00",
+          "event": "SCOPE_TRANSFERRED_TO_REVISION",
+          "from_specimen": "SPEC-BOUND-001",
+          "to_specimen": "SPEC-BOUND-002",
+          "reason": "Boundary 修订件恢复来样，受托对照访问从失效旧件接续到修订件。"
+        },
+        {
+          "at": "2026-12-06T10:45:00+08:00",
+          "event": "SCOPE_REVOKED",
+          "specimen_id": "SPEC-BOUND-002",
+          "reason": "恢复来样后只撤一份授权使用范围：受托人 A 对 Boundary 修订件的对照访问；其 Alpha 访问和受托人 B 不受影响。"
+        }
+      ]
+    },
+    "GRANT-TRUSTEE-B": {
+      "grant_id": "GRANT-TRUSTEE-B",
+      "trustee_id": "TRUSTEE-REVIEWER-B",
+      "resource_window_id": "WIN-REVIEW-B",
+      "scopes": [
+        "SPEC-ALPHA-001"
+      ],
+      "state": "WINDOW_CLOSED",
+      "history": [
+        {
+          "at": "2026-12-06T09:15:00+08:00",
+          "event": "GRANT_ISSUED",
+          "scopes": [
+            "SPEC-ALPHA-001"
+          ]
+        },
+        {
+          "at": "2026-12-06T10:45:00+08:00",
+          "event": "WINDOW_CLOSED",
+          "reason": "独立审阅资源窗 B 到期关闭，只剩 A 一个资源窗。"
+        }
+      ]
+    }
+  },
+  "resource_windows": {
+    "WIN-REVIEW-A": true,
+    "WIN-REVIEW-B": false
+  },
+  "synthetic_bucket": {
+    "SYNTH-001": {
+      "sample_id": "SYNTH-001",
+      "derived_from_specimen": "SPEC-ALPHA-001",
+      "portfolio_pseudonym": "SYN-13D9379B7CE0",
+      "line_public": true,
+      "content_sha256": "0ad44b85e574b735d1d073e033704a2949e0277178c732cb3fcc14c4ba2cbd26",
+      "donated_at": "2026-12-06T09:30:00+08:00",
+      "cost_payload": {
+        "leg_count": 2,
+        "gross_notional": "20000.00",
+        "fees_total": "4.00",
+        "shortfall_total": "6.00",
+        "total_execution_cost": "10.00",
+        "legs": [
+          {
+            "instrument_pseudonym": "INST-0F2A7189AA",
+            "side": "SELL",
+            "lots": 1,
+            "units": 100,
+            "fee": "2.08",
+            "shortfall_total": "3.00",
+            "total_cost": "5.08",
+            "data_as_of": "2026-12-04T09:40:00+08:00"
+          },
+          {
+            "instrument_pseudonym": "INST-C6302A7EFE",
+            "side": "BUY",
+            "lots": 1,
+            "units": 100,
+            "fee": "1.92",
+            "shortfall_total": "3.00",
+            "total_cost": "4.92",
+            "data_as_of": "2026-12-04T09:40:00+08:00"
+          }
+        ]
+      }
+    },
+    "SYNTH-002": {
+      "sample_id": "SYNTH-002",
+      "derived_from_specimen": "SPEC-BOUND-002",
+      "portfolio_pseudonym": "SYN-E12D8CA74913",
+      "line_public": true,
+      "content_sha256": "72260adbaccfec10977500382ee11ac8d5839d9e052b2ce86a1128146438d722",
+      "donated_at": "2026-12-06T11:00:00+08:00",
+      "cost_payload": {
+        "leg_count": 1,
+        "gross_notional": "9704.00",
+        "fees_total": "2.91",
+        "shortfall_total": "4.00",
+        "total_execution_cost": "6.91",
+        "legs": [
+          {
+            "instrument_pseudonym": "INST-4CCE710449",
+            "side": "BUY",
+            "lots": 1,
+            "units": 100,
+            "fee": "2.91",
+            "shortfall_total": "4.00",
+            "total_cost": "6.91",
+            "data_as_of": "2026-12-04T10:10:00+08:00"
+          }
+        ]
+      }
+    }
+  },
+  "versions": [
+    {
+      "version": "PUBLIC-COST-V1",
+      "created_at": "2026-12-06T09:30:00+08:00",
+      "state": "SUPERSEDED",
+      "included_specimen_ids": [
+        "SPEC-ALPHA-001"
+      ],
+      "excluded": [
+        {
+          "specimen_id": "SPEC-BOUND-001",
+          "state": "PENDING",
+          "reason": "consent=CONDITIONAL; risk line is not public"
+        }
+      ],
+      "retained_totals": {
+        "retained_from_prior_versions": null,
+        "note": "首个版本，无历史保留总计。",
+        "published_version_totals": {
+          "gross_notional": "20000.00",
+          "fees_total": "4.00",
+          "shortfall_total": "6.00",
+          "total_execution_cost": "10.00"
+        }
+      },
+      "change_scope": {
+        "kind": "INITIAL_RELEASE",
+        "included_new": [
+          "SPEC-ALPHA-001"
+        ],
+        "excluded_pending": [
+          "SPEC-BOUND-001"
+        ],
+        "note": "Boundary 仅持有条件贡献且线路未公开，材料不足，挂起而非丢弃。"
+      },
+      "grants_effective": [
+        {
+          "grant_id": "GRANT-TRUSTEE-A",
+          "trustee_id": "TRUSTEE-REVIEWER-A",
+          "resource_window_id": "WIN-REVIEW-A",
+          "window_open": true,
+          "grant_state": "ACTIVE",
+          "issued_scopes": [
+            "SPEC-ALPHA-001",
+            "SPEC-BOUND-001"
+          ],
+          "effective_scopes": [
+            "SPEC-ALPHA-001"
+          ]
+        },
+        {
+          "grant_id": "GRANT-TRUSTEE-B",
+          "trustee_id": "TRUSTEE-REVIEWER-B",
+          "resource_window_id": "WIN-REVIEW-B",
+          "window_open": true,
+          "grant_state": "ACTIVE",
+          "issued_scopes": [
+            "SPEC-ALPHA-001"
+          ],
+          "effective_scopes": [
+            "SPEC-ALPHA-001"
+          ]
+        }
+      ],
+      "synthetic_sample_ids": [],
+      "predecessor_manifest_sha256": null,
+      "manifest_sha256": "1a781c502f1323540b24de5fdf4efbb28396da19e4c4fb2afcd44330e717ec49",
+      "delivery_guarantee": "本版本正式交付读者后，清单 SHA-256 即刻固化；费用更正、贡献撤出或授权撤权只会产生新版本，已发版本的标本内容、授权快照与保留总计不回写、不删除。"
+    },
+    {
+      "version": "PUBLIC-COST-V2",
+      "created_at": "2026-12-06T11:00:00+08:00",
+      "state": "CURRENT",
+      "included_specimen_ids": [
+        "SPEC-ALPHA-001",
+        "SPEC-BOUND-002"
+      ],
+      "excluded": [
+        {
+          "specimen_id": "SPEC-BOUND-001",
+          "state": "INVALIDATED",
+          "reason": "contribution withdrawn: 隔壁教研台撤出有条件贡献；未满足条件即失效，逐个失效，不影响 Alpha 标本。"
+        }
+      ],
+      "retained_totals": {
+        "retained_from_prior_versions": {
+          "version": "PUBLIC-COST-V1",
+          "totals": {
+            "gross_notional": "20000.00",
+            "fees_total": "4.00",
+            "shortfall_total": "6.00",
+            "total_execution_cost": "10.00"
+          }
+        },
+        "note": "v1 已固化的 Alpha 总计原样保留；v2 在其上加入 Boundary 修订件，已发版本清单哈希不回写。",
+        "published_version_totals": {
+          "gross_notional": "29704.00",
+          "fees_total": "6.91",
+          "shortfall_total": "10.00",
+          "total_execution_cost": "16.91"
+        }
+      },
+      "change_scope": {
+        "kind": "REVISION_AND_SCOPE_CHANGE",
+        "added": [
+          "SPEC-BOUND-002"
+        ],
+        "invalidated": [
+          "SPEC-BOUND-001"
+        ],
+        "fee_correction": {
+          "specimen": "SPEC-BOUND-002",
+          "old_fee": "1.94",
+          "corrected_fee": "2.91",
+          "old_content_sha256": "ed69613859e32a90f055295d6e9fbf35170118badd1eefab4170110c83a1fc99",
+          "new_content_sha256": "4402655b0062daa609f5872a0bb90c05b913479294e914ad44fa8b89b0141703",
+          "note": "旧轮实际费用被更正；旧标本不回写，以修订件进入新版本。"
+        },
+        "grant_scope_revoked": {
+          "grant": "GRANT-TRUSTEE-A",
+          "specimen": "SPEC-BOUND-002"
+        },
+        "grant_scope_transferred": {
+          "grant": "GRANT-TRUSTEE-A",
+          "from": "SPEC-BOUND-001",
+          "to": "SPEC-BOUND-002"
+        },
+        "window_closed": "WIN-REVIEW-B"
+      },
+      "grants_effective": [
+        {
+          "grant_id": "GRANT-TRUSTEE-A",
+          "trustee_id": "TRUSTEE-REVIEWER-A",
+          "resource_window_id": "WIN-REVIEW-A",
+          "window_open": true,
+          "grant_state": "SCOPE_REVOKED",
+          "issued_scopes": [
+            "SPEC-ALPHA-001"
+          ],
+          "effective_scopes": [
+            "SPEC-ALPHA-001"
+          ]
+        },
+        {
+          "grant_id": "GRANT-TRUSTEE-B",
+          "trustee_id": "TRUSTEE-REVIEWER-B",
+          "resource_window_id": "WIN-REVIEW-B",
+          "window_open": false,
+          "grant_state": "WINDOW_CLOSED",
+          "issued_scopes": [
+            "SPEC-ALPHA-001"
+          ],
+          "effective_scopes": []
+        }
+      ],
+      "synthetic_sample_ids": [
+        "SYNTH-001"
+      ],
+      "predecessor_manifest_sha256": "1a781c502f1323540b24de5fdf4efbb28396da19e4c4fb2afcd44330e717ec49",
+      "manifest_sha256": "9e74eb684af24f51f8171f8417b4b81cd5a9688e6cb790b944954b1867ff6750",
+      "delivery_guarantee": "本版本正式交付读者后，清单 SHA-256 即刻固化；费用更正、贡献撤出或授权撤权只会产生新版本，已发版本的标本内容、授权快照与保留总计不回写、不删除。"
+    }
+  ],
+  "audit_log": [
+    {
+      "seq": 1,
+      "at": "2026-12-06T09:00:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "CAPITAL_FLOW_REJECTED_AS_COST",
+      "details": {
+        "amount": "80000.00",
+        "kind": "EXTERNAL_CASH",
+        "note": "新预算 80,000 是外部现金流入，不能计入执行成本标本。"
+      },
+      "prev_hash": null,
+      "entry_hash": "56a665f2185ca6b6a5322012dca6eb8c489f4abfdb9bcebd86c6b23175f7dc86"
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-06T09:00:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "CAPITAL_FLOW_REJECTED_AS_COST",
+      "details": {
+        "amount": "99000.00",
+        "kind": "EXTERNAL_POSITION",
+        "note": "中间追加 1,000 份票券按 99.00 计 99,000，是外部实物投入，不是费用。"
+      },
+      "prev_hash": "56a665f2185ca6b6a5322012dca6eb8c489f4abfdb9bcebd86c6b23175f7dc86",
+      "entry_hash": "edc153dfd5b07f36c21973c6d470e34efbeae081dd9d72a399599c9c7f680e85"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-06T09:00:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "SPECIMEN_REGISTERED",
+      "details": {
+        "specimen_id": "SPEC-ALPHA-001",
+        "state": "ELIGIBLE",
+        "consent": "CONTRIBUTED",
+        "line_public": true,
+        "revision_of": null,
+        "content_sha256": "6b4507523b970cf2573494c94d0b58b94d75a53a8ac2b569d6fa93d89212972b"
+      },
+      "prev_hash": "edc153dfd5b07f36c21973c6d470e34efbeae081dd9d72a399599c9c7f680e85",
+      "entry_hash": "754f05c3efc69abee161c721ab50561993f6038adb8e7cd6b0883bedf08078b6"
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-06T09:00:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "SPECIMEN_REGISTERED",
+      "details": {
+        "specimen_id": "SPEC-BOUND-001",
+        "state": "PENDING",
+        "consent": "CONDITIONAL",
+        "line_public": false,
+        "revision_of": null,
+        "content_sha256": "ed69613859e32a90f055295d6e9fbf35170118badd1eefab4170110c83a1fc99"
+      },
+      "prev_hash": "754f05c3efc69abee161c721ab50561993f6038adb8e7cd6b0883bedf08078b6",
+      "entry_hash": "566d0cc1faa59f337acb231471c48ac7149bbc505c5c350f230edf16703ad4b3"
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-06T09:15:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "RESOURCE_WINDOW_OPENED",
+      "details": {
+        "window_id": "WIN-REVIEW-A"
+      },
+      "prev_hash": "566d0cc1faa59f337acb231471c48ac7149bbc505c5c350f230edf16703ad4b3",
+      "entry_hash": "5fd3e646061bad514f9054b437832517149524edab0fddad5d14b98fddc5a87d"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-06T09:15:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "RESOURCE_WINDOW_OPENED",
+      "details": {
+        "window_id": "WIN-REVIEW-B"
+      },
+      "prev_hash": "5fd3e646061bad514f9054b437832517149524edab0fddad5d14b98fddc5a87d",
+      "entry_hash": "28e7ed806c9533891d30cbf56070aab0cad715dea507af1696414a9f7c661b3e"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-06T09:15:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "TRUSTEE_GRANT_ISSUED",
+      "details": {
+        "grant_id": "GRANT-TRUSTEE-A",
+        "trustee_id": "TRUSTEE-REVIEWER-A",
+        "window": "WIN-REVIEW-A",
+        "scopes": [
+          "SPEC-ALPHA-001",
+          "SPEC-BOUND-001"
+        ]
+      },
+      "prev_hash": "28e7ed806c9533891d30cbf56070aab0cad715dea507af1696414a9f7c661b3e",
+      "entry_hash": "095089e151395b4d5fb95c3f45863e57a8ff5371dc040aee72ef9905512c4d17"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-06T09:15:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "TRUSTEE_GRANT_ISSUED",
+      "details": {
+        "grant_id": "GRANT-TRUSTEE-B",
+        "trustee_id": "TRUSTEE-REVIEWER-B",
+        "window": "WIN-REVIEW-B",
+        "scopes": [
+          "SPEC-ALPHA-001"
+        ]
+      },
+      "prev_hash": "095089e151395b4d5fb95c3f45863e57a8ff5371dc040aee72ef9905512c4d17",
+      "entry_hash": "7f62113f0d4dd3fa9ca71702989d19c516607d977231ef466ae660ec201b46b7"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-06T09:30:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "REVALIDATION_SWEEP",
+      "details": {
+        "eligible": [
+          "SPEC-ALPHA-001"
+        ],
+        "pending_or_invalid": [
+          "SPEC-BOUND-001"
+        ]
+      },
+      "prev_hash": "7f62113f0d4dd3fa9ca71702989d19c516607d977231ef466ae660ec201b46b7",
+      "entry_hash": "17643d636d6001832bd3b17af3ab7fd3aa9c3e18db882ed09d019d79be81c4d9"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-06T09:30:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "VERSION_PUBLISHED",
+      "details": {
+        "version": "PUBLIC-COST-V1",
+        "manifest_sha256": "1a781c502f1323540b24de5fdf4efbb28396da19e4c4fb2afcd44330e717ec49",
+        "included": [
+          "SPEC-ALPHA-001"
+        ],
+        "predecessor": null
+      },
+      "prev_hash": "17643d636d6001832bd3b17af3ab7fd3aa9c3e18db882ed09d019d79be81c4d9",
+      "entry_hash": "311773877d73c58228a1e71758bca01026fa12136cfae4410e8de1bf19038fcc"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-06T09:30:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "SYNTHETIC_SAMPLE_DONATED",
+      "details": {
+        "sample_id": "SYNTH-001",
+        "derived_from": "SPEC-ALPHA-001",
+        "pseudonym": "SYN-13D9379B7CE0"
+      },
+      "prev_hash": "311773877d73c58228a1e71758bca01026fa12136cfae4410e8de1bf19038fcc",
+      "entry_hash": "be7fea68dbf031aa89200a34ea0d76c5e285ecb1f67244b29e9d31dc54c12444"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-06T10:00:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "CONTRIBUTION_WITHDRAWN",
+      "details": {
+        "specimen_id": "SPEC-BOUND-001",
+        "reason": "隔壁教研台撤出有条件贡献；未满足条件即失效，逐个失效，不影响 Alpha 标本。"
+      },
+      "prev_hash": "be7fea68dbf031aa89200a34ea0d76c5e285ecb1f67244b29e9d31dc54c12444",
+      "entry_hash": "8aaa0712079ea8920d80feafb49883fbc3b4aefdc120eb63aa08f099c1150989"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-06T10:30:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "SPECIMEN_REVALIDATED_ON_ARRIVAL",
+      "details": {
+        "new_specimen_id": "SPEC-BOUND-002",
+        "replaced_specimen_id": "SPEC-BOUND-001",
+        "fee_content_changed": true,
+        "new_content_sha256": "4402655b0062daa609f5872a0bb90c05b913479294e914ad44fa8b89b0141703",
+        "state": "ELIGIBLE",
+        "consent": "CONTRIBUTED",
+        "line_public": true
+      },
+      "prev_hash": "8aaa0712079ea8920d80feafb49883fbc3b4aefdc120eb63aa08f099c1150989",
+      "entry_hash": "738eb476478cd6a46ff7eb29f0ae9434a9b1e0d9c733a2ca5100fe046cc6fdd2"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-06T10:45:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "GRANT_SCOPE_TRANSFERRED",
+      "details": {
+        "grant_id": "GRANT-TRUSTEE-A",
+        "from_specimen": "SPEC-BOUND-001",
+        "to_specimen": "SPEC-BOUND-002",
+        "reason": "Boundary 修订件恢复来样，受托对照访问从失效旧件接续到修订件。"
+      },
+      "prev_hash": "738eb476478cd6a46ff7eb29f0ae9434a9b1e0d9c733a2ca5100fe046cc6fdd2",
+      "entry_hash": "f47d6acc95b42b86acf0e7b95df29f52fe4e5046d519bfdf91304087372ca683"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-06T10:45:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "GRANT_SCOPE_REVOKED",
+      "details": {
+        "grant_id": "GRANT-TRUSTEE-A",
+        "specimen_id": "SPEC-BOUND-002",
+        "remaining_scopes": [
+          "SPEC-ALPHA-001"
+        ],
+        "reason": "恢复来样后只撤一份授权使用范围：受托人 A 对 Boundary 修订件的对照访问；其 Alpha 访问和受托人 B 不受影响。"
+      },
+      "prev_hash": "f47d6acc95b42b86acf0e7b95df29f52fe4e5046d519bfdf91304087372ca683",
+      "entry_hash": "66b8a3f32ab456ec340b736980a4cd6003572d68593dc5557e16775fe0c79cdb"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-06T10:45:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "RESOURCE_WINDOW_CLOSED",
+      "details": {
+        "window_id": "WIN-REVIEW-B",
+        "reason": "独立审阅资源窗 B 到期关闭，只剩 A 一个资源窗。"
+      },
+      "prev_hash": "66b8a3f32ab456ec340b736980a4cd6003572d68593dc5557e16775fe0c79cdb",
+      "entry_hash": "020eb2a52422ae3cf5c42c4f10495153d5526b388ceb550a8ba046af22187485"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-06T11:00:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "REVALIDATION_SWEEP",
+      "details": {
+        "eligible": [
+          "SPEC-ALPHA-001",
+          "SPEC-BOUND-002"
+        ],
+        "pending_or_invalid": [
+          "SPEC-BOUND-001"
+        ]
+      },
+      "prev_hash": "020eb2a52422ae3cf5c42c4f10495153d5526b388ceb550a8ba046af22187485",
+      "entry_hash": "c5a3b73b405bb09bf3fa1d3bc3e6072b22efb73e9c7f08292676bef3a0802ccb"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-06T11:00:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "VERSION_PUBLISHED",
+      "details": {
+        "version": "PUBLIC-COST-V2",
+        "manifest_sha256": "9e74eb684af24f51f8171f8417b4b81cd5a9688e6cb790b944954b1867ff6750",
+        "included": [
+          "SPEC-ALPHA-001",
+          "SPEC-BOUND-002"
+        ],
+        "predecessor": "1a781c502f1323540b24de5fdf4efbb28396da19e4c4fb2afcd44330e717ec49"
+      },
+      "prev_hash": "c5a3b73b405bb09bf3fa1d3bc3e6072b22efb73e9c7f08292676bef3a0802ccb",
+      "entry_hash": "7568eec7c7ed6e8f22bdf320554a12d28151d4dda134d999e973607e358eb93f"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-06T11:00:00+08:00",
+      "archive_id": "ARCH-PUBLIC-COST-20261206",
+      "event": "SYNTHETIC_SAMPLE_DONATED",
+      "details": {
+        "sample_id": "SYNTH-002",
+        "derived_from": "SPEC-BOUND-002",
+        "pseudonym": "SYN-E12D8CA74913"
+      },
+      "prev_hash": "7568eec7c7ed6e8f22bdf320554a12d28151d4dda134d999e973607e358eb93f",
+      "entry_hash": "417389d1d5f2286f8c24354dbe1511938bdaeb07d685e92a9a9c7f0096ad9273"
+    }
+  ],
+  "audit_chain_intact": true
+}

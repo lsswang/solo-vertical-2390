@@ -1,0 +1,18 @@
+{
+  "package_id": "FREEZE-V1-001",
+  "frozen_from_version": "PUBLIC-COST-V1",
+  "aggregation_scope": [
+    "SPEC-ALPHA-001"
+  ],
+  "specimen_hashes": {
+    "SPEC-ALPHA-001": "6b4507523b970cf2573494c94d0b58b94d75a53a8ac2b569d6fa93d89212972b"
+  },
+  "totals": {
+    "gross_notional": "20000.00",
+    "fees_total": "4.00",
+    "shortfall_total": "6.00",
+    "total_execution_cost": "10.00"
+  },
+  "change_note": "路线 A 对照：稳住 v1 已承诺的 Alpha 聚合范围；变化只通过新包+变更说明发布。",
+  "package_sha256": "17c7677733d5393c3262946d5d1d56932d1e7df6801e54d7b67b8dbb4b3e22df"
+}

@@ -12,7 +12,11 @@
 ```bash
 cd /workspace
 python -m rebalance_desk.cli run --out reports
-python -m unittest rebalance_desk.tests.test_desk -v
+python -m rebalance_desk.cli archive --out reports/public_archive
+python -m unittest rebalance_desk.tests.test_desk rebalance_desk.tests.test_archive -v
+python baseline_checks/flows.py        # 资金流分离基线
+python baseline_checks/versions.py     # 旧轮版本不被当前目标改写
+python baseline_checks/recompute.py    # 交付方只凭参数独立重算费用，不翻候选日志
 ```
 
 运行后会生成：
@@ -23,6 +27,47 @@ python -m unittest rebalance_desk.tests.test_desk -v
 - `reports/fills.jsonl`：主组合真实成交与对照分支纸面成交（带 `scenario` 标签）。
 - `reports/decisions.jsonl`：每拍规划、约束和执行结果。
 - `reports/ledger_events.jsonl`：现金、外部流、成交和费用事件。
+- `reports/public_archive/`：公开执行成本档（见下节）。
+
+## 公开执行成本档（两个账号各一笔费用，谁能入档？）
+
+`python -m rebalance_desk.cli archive` 在不改动原研究台流水线的前提下，构建真实
+执行成本分解与公开治理生命周期，产物在 `reports/public_archive/`：
+
+- `cost_batches.json`：两间真实账号的成本批。每腿锚定成交当拍只追加快照的教学报价
+  （卖用 bid、买用 ask），分解为**费 + 买卖价差短差**，并记录 `data_as_of` 来源/到达时间；
+  不读取成交公告之后才能看见的价格。
+- `manifest_v1.json` / `manifest_v2.json`：两个正式交付版本，清单 SHA-256 固化并前后链接。
+- `public_cost_archive.json`：标本、受托授权、资源窗、非实名合成样本桶与链式审计全量导出。
+- `frozen_package_v1/v2.json`：路线 A（冻结包）对照实现。
+- `PUBLIC_COST_ARCHIVE.md`：面向人的完整说明。
+
+**结论**：首轮发布只有 **Alpha（P-TEACH-ALPHA）** 的成果能进入公开成本档——它贡献有效、
+风险线路公开（费 4.00、短差 6.00、成本合计 10.00）。**Boundary（P-BOUNDARY-JITTER）**
+首件只有条件贡献且线路未公开，在 v1 中以 `PENDING` 挂起并在 `excluded` 显式列名；条件贡献
+随后撤出使旧件 `INVALIDATED`，旧轮费用按交付方掌握的费率从 1.94 更正为 2.91（内容哈希改变、
+旧标本不回写），修订件以有效贡献和公开线路恢复后才进入 v2。
+
+治理要点：
+
+1. **材料不足时挂起**：条件/非公开标本逐项 `PENDING` 并保留原因，不静默塞进聚合。
+2. **资金补入不算费用**：80,000 外部现金与 99,000 外部实物投入被拒收为成本标本并写入审计；
+   只有真实成交的费与短差入档（与 `build_performance_bridge` 的资金/P&L 分离一致）。
+3. **正式交付的版本保证**：每版清单哈希固化；费用更正、贡献撤出、授权撤权只产生新版本，
+   已发版本的标本内容、授权快照与保留总计不回写、不删除。
+4. **路线选择**：题目允许冻结包（A）或逐个失效容器（B）二选一，本交付选 **B**
+   （到场补查真实授权、逐项失效），并附 A 的冻结包对照；撤权只作用于被点名的那一份
+   授权使用范围，受托人的其他范围不受影响。
+
+### 给原提交另建工作树做基线核验
+
+```bash
+git worktree add --detach .worktrees/original-baseline <原提交>
+cd .worktrees/original-baseline
+python baseline_checks/flows.py && python baseline_checks/versions.py
+```
+
+新代码只加在主工作区，基线工作树保持原提交内容，用于确认资金流分离与旧轮版本语义未被改写。
 
 ## 本交付选择的路线
 
@@ -127,10 +172,20 @@ rebalance_desk/
   rebalance.py      # 整手枚举、深度/费用/额度约束、执行
   engine.py         # DeskEngine 与越带 episode 状态机
   scenarios.py      # 两个教学组合、对照实验和确定性行情/目标
+  cost_breakdown.py # 真实执行成本分解（费/短差，锚定本轮报价，参数重算）
+  public_archive.py # 公开成本档：受托授权、逐个失效容器、合成样本桶、版本哈希
+  frozen_package.py # 路线 A 对照：冻结包与变更说明
+  archive_demo.py   # 公开成本档治理生命周期编排
+  archive_reporting.py # 公开成本档 Markdown 渲染
   reporting.py      # Markdown 报告渲染
   artifacts.py      # JSON/JSONL 写出
-  cli.py            # python -m rebalance_desk.cli run
-  tests/test_desk.py # 7 个行为测试
+  cli.py            # python -m rebalance_desk.cli run|archive
+  tests/test_desk.py    # 7 个行为测试
+  tests/test_archive.py # 15 个成本分解/治理/冻结包测试
+baseline_checks/
+  flows.py          # 资金流分离基线
+  versions.py       # 旧轮版本小验
+  recompute.py      # 不翻候选日志的参数独立重算
 ```
 
 ## 替换行情和风险目标

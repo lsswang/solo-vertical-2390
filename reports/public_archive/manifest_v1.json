@@ -1,0 +1,68 @@
+{
+  "version": "PUBLIC-COST-V1",
+  "created_at": "2026-12-06T09:30:00+08:00",
+  "state": "CURRENT",
+  "included_specimen_ids": [
+    "SPEC-ALPHA-001"
+  ],
+  "excluded": [
+    {
+      "specimen_id": "SPEC-BOUND-001",
+      "state": "PENDING",
+      "reason": "consent=CONDITIONAL; risk line is not public"
+    }
+  ],
+  "retained_totals": {
+    "retained_from_prior_versions": null,
+    "note": "首个版本，无历史保留总计。",
+    "published_version_totals": {
+      "gross_notional": "20000.00",
+      "fees_total": "4.00",
+      "shortfall_total": "6.00",
+      "total_execution_cost": "10.00"
+    }
+  },
+  "change_scope": {
+    "kind": "INITIAL_RELEASE",
+    "included_new": [
+      "SPEC-ALPHA-001"
+    ],
+    "excluded_pending": [
+      "SPEC-BOUND-001"
+    ],
+    "note": "Boundary 仅持有条件贡献且线路未公开，材料不足，挂起而非丢弃。"
+  },
+  "grants_effective": [
+    {
+      "grant_id": "GRANT-TRUSTEE-A",
+      "trustee_id": "TRUSTEE-REVIEWER-A",
+      "resource_window_id": "WIN-REVIEW-A",
+      "window_open": true,
+      "grant_state": "ACTIVE",
+      "issued_scopes": [
+        "SPEC-ALPHA-001",
+        "SPEC-BOUND-001"
+      ],
+      "effective_scopes": [
+        "SPEC-ALPHA-001"
+      ]
+    },
+    {
+      "grant_id": "GRANT-TRUSTEE-B",
+      "trustee_id": "TRUSTEE-REVIEWER-B",
+      "resource_window_id": "WIN-REVIEW-B",
+      "window_open": true,
+      "grant_state": "ACTIVE",
+      "issued_scopes": [
+        "SPEC-ALPHA-001"
+      ],
+      "effective_scopes": [
+        "SPEC-ALPHA-001"
+      ]
+    }
+  ],
+  "synthetic_sample_ids": [],
+  "predecessor_manifest_sha256": null,
+  "manifest_sha256": "1a781c502f1323540b24de5fdf4efbb28396da19e4c4fb2afcd44330e717ec49",
+  "delivery_guarantee": "本版本正式交付读者后，清单 SHA-256 即刻固化；费用更正、贡献撤出或授权撤权只会产生新版本，已发版本的标本内容、授权快照与保留总计不回写、不删除。"
+}

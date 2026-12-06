@@ -1,0 +1,22 @@
+{
+  "question": "两个研究账号都只花了一笔费用，哪份成果能进入公开成本档？",
+  "alpha": {
+    "portfolio_id": "P-TEACH-ALPHA",
+    "specimen_id": "SPEC-ALPHA-001",
+    "in_v1": true,
+    "in_v2": true,
+    "reason": "贡献有效且风险线路公开，v1 即可进入并保留到 v2。",
+    "total_execution_cost": "10.00"
+  },
+  "boundary": {
+    "portfolio_id": "P-BOUNDARY-JITTER",
+    "v1_specimen": "SPEC-BOUND-001",
+    "v1_state": "PENDING",
+    "v1_pending_reason": "consent=CONDITIONAL; risk line is not public",
+    "later_state": "INVALIDATED",
+    "v2_specimen": "SPEC-BOUND-002",
+    "v2_state": "ELIGIBLE",
+    "reason": "v1 时只有条件贡献且线路不公开，挂起、不能入档；条件贡献随后撤出，旧件失效；费用更正后的修订件以有效贡献、公开线路恢复，才进入 v2。"
+  },
+  "conclusion": "首轮发布只有 Alpha（P-TEACH-ALPHA）的成果能进入公开成本档；Boundary（P-BOUNDARY-JITTER）到 v2 完成更正、恢复并重新授权后才入档。"
+}

@@ -1,0 +1,20 @@
+{
+  "package_id": "FREEZE-V2-001",
+  "frozen_from_version": "PUBLIC-COST-V2",
+  "aggregation_scope": [
+    "SPEC-ALPHA-001",
+    "SPEC-BOUND-002"
+  ],
+  "specimen_hashes": {
+    "SPEC-ALPHA-001": "6b4507523b970cf2573494c94d0b58b94d75a53a8ac2b569d6fa93d89212972b",
+    "SPEC-BOUND-002": "4402655b0062daa609f5872a0bb90c05b913479294e914ad44fa8b89b0141703"
+  },
+  "totals": {
+    "gross_notional": "29704.00",
+    "fees_total": "6.91",
+    "shortfall_total": "10.00",
+    "total_execution_cost": "16.91"
+  },
+  "change_note": "路线 A 对照：新冻结包，变更说明记录 Boundary 修订件与单份授权撤权。",
+  "package_sha256": "4e08da2129a81a954fffa79eb3b35064b8a36b790f9f5382685ed9a8d7b11af0"
+}
